@@ -3,7 +3,7 @@
 
 服务端使用很简单，直接在命令行启动 websocketd，指定这个脚本作为服务，即架设好了一个服务端：
 
-`websocketd --port=4025 php chat.php`
+`websocketd --port=9501 php chat.php`
 
 ## 十秒入门教程，计数服务端count.php
 ```
